@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+/* =========================================
+   INSTINCT GOLF - DESIGN TOKENS
+   ========================================= */
+
+@theme {
+  /* Brand colors */
+  --color-forest-900: #14281E;
+  --color-forest-800: #1E3A2B;
+  --color-forest-600: #36634A;
+  --color-forest-500: #497B5E;
+
+  /* Neutral colors */
+  --color-cream-50: #FDFAF5;
+  --color-cream-100: #F7F3EC;
+  --color-cream-300: #E2D7C5;
+
+  /* Supporting colors */
+  --color-sage-200: #C5D8CC;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Instrument Serif", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@keyframes status-blink {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(73, 123, 94, 0.4);
+  }
+
+  50% {
+    opacity: 0.35;
+    box-shadow: 0 0 0 5px rgba(73, 123, 94, 0);
+  }
+}
+
+.animate-status-blink {
+  animation: status-blink 1.75s ease-in-out infinite;
+}
+
+/* =========================================
+   GLOBAL BASE STYLES
+   ========================================= */
+
+:root {
+  font-family: var(--font-sans);
+  color: var(--color-forest-900);
+  background: var(--color-cream-50);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
