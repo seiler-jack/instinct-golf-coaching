@@ -18,8 +18,9 @@ interface NavbarProps {
 
 const defaultLinks: NavLink[] = [
   { label: 'Home', href: '/' },
-  { label: 'About', href: '/about' },
+  { label: 'Philosophy', href: '/philosophy' },
   { label: 'Coaching', href: '/coaching' },
+  { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ]
 
