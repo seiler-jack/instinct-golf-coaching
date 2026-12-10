@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
 import { Container } from '../ui/Container'
+import { useContactModal } from '../forms/useContactModal'
 
 export interface NavLink {
   label: string
@@ -11,7 +12,6 @@ export interface NavLink {
 interface NavbarProps {
   links?: NavLink[]
   ctaLabel?: string
-  ctaHref?: string
   brandName?: string
   brandDescriptor?: string
 }
@@ -27,11 +27,11 @@ const defaultLinks: NavLink[] = [
 export function Navbar({
   links = defaultLinks,
   ctaLabel = 'Book a Strategy Session',
-  ctaHref = '#contact',
   brandName = 'INSTINCT',
   brandDescriptor = 'Golf Coaching',
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false)
+  const { openContactModal } = useContactModal()
 
   const closeMenu = () => setMenuOpen(false)
 
@@ -72,14 +72,14 @@ export function Navbar({
           </nav>
 
           {/* Desktop CTA */}
-          <a
-            href={ctaHref}
-            className="hidden shrink-0 items-center gap-2 rounded-full bg-forest-900 px-5 py-3 text-sm font-semibold !text-cream-50 transition-colors hover:bg-forest-600 hover:!text-cream-50 lg:inline-flex"
+          <button
+            type="button"
+            onClick={() => openContactModal('Navbar — Book a Strategy Session')}
+            className="hidden shrink-0 items-center gap-2 rounded-full bg-forest-900 px-5 py-3 text-sm font-semibold text-cream-50 transition-colors hover:bg-forest-600 hover:text-cream-50 lg:inline-flex"
           >
             <span>{ctaLabel}</span>
             <ArrowUpRight size={15} />
-          </a>
-
+          </button>
 
           {/* Mobile menu button */}
           <button
@@ -113,14 +113,17 @@ export function Navbar({
                 </a>
               ))}
 
-              <a
-                href={ctaHref}
-                onClick={closeMenu}
-                className="inline-flex w-fit items-center gap-2 rounded-full bg-forest-900 px-5 py-3 text-sm font-semibold !text-cream-50 transition-colors hover:bg-forest-600 hover:!text-cream-50"
+              <button
+                type="button"
+                onClick={() => {
+                  closeMenu()
+                  openContactModal('Mobile Navbar — Book a Strategy Session')
+                }}
+                className="inline-flex w-fit items-center gap-2 rounded-full bg-forest-900 px-5 py-3 text-sm font-semibold text-cream-50 transition-colors hover:bg-forest-600 hover:text-cream-50"
               >
                 <span>{ctaLabel}</span>
                 <ArrowUpRight size={15} />
-              </a>
+              </button>
             </div>
           </nav>
         )}

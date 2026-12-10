@@ -66,10 +66,11 @@ export function AboutStory() {
               <p>
                 That's where I come in. I want to help you see the course
                 differently, think more clearly, make smarter decisions, and
-                play with greater intention. You don't always need a different
-                swing or a different outlook to enjoy golf more. Sometimes
-                you need better information, a simpler decision, and the
-                confidence to commit to it.
+                play with greater intention. Often times you don't need 
+                truckloads of data to get better, just like you don't always 
+                need a different swing or a different outlook to enjoy golf 
+                more. Sometimes you need better information, a simpler decision, 
+                and the confidence to commit to it.
               </p>
             </div>
 
