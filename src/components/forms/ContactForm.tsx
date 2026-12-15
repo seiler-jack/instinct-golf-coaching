@@ -196,7 +196,7 @@ export function ContactForm({
           id="contact-message"
           name="message"
           rows={4}
-          placeholder="Tell me a little about your game and what you'd like to improve..."
+          placeholder="Tell me about your game and what you'd like to improve..."
           className={`${inputClasses} resize-y`}
         />
       </div>

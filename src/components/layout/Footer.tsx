@@ -18,8 +18,8 @@ interface FooterProps {
 const defaultNavigation: FooterLink[] = [
   { label: 'Home', href: '/' },
   { label: 'Philosophy', href: '/philosophy' },
-  { label: 'About', href: '/about' },
   { label: 'Coaching', href: '/coaching' },
+  { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ]
 

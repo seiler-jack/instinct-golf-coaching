@@ -12,7 +12,7 @@ interface AnnouncementBarProps {
 export function AnnouncementBar({
   message = 'Thoughtful coaching. Better decisions. Lower scores.',
   linkLabel = 'Explore coaching',
-  linkHref = '#coaching',
+  linkHref = '/coaching',
   dismissible = true,
 }: AnnouncementBarProps) {
   const [visible, setVisible] = useState(true)
