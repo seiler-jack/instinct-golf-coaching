@@ -11,7 +11,7 @@ function Home() {
 
       primaryButton={{
         label: 'Explore Coaching',
-        href: '#coaching',
+        href: '/coaching',
       }}
 
       secondaryButton={{

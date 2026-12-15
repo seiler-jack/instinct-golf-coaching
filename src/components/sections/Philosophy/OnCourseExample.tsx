@@ -404,7 +404,7 @@ export function OnCourseExample() {
               </p>
 
               <a
-                href="/#programs"
+                href="/coaching"
                 className="
                   inline-flex min-h-11 items-center gap-2
                   text-sm font-bold text-forest-900
