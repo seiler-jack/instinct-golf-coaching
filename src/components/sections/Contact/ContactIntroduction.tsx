@@ -27,6 +27,14 @@ export function ContactIntroduction() {
           everything figured out. Give me a little context and
           we can work out whether Instinct is a good fit.
         </p>
+
+        <p>
+          I am based out of Kansas City and love to work with 
+          golfers in person, but for those outside the area, 
+          I am happy to work with you remotely or via whatever 
+          medium works best for you. I look forward to hearing 
+          from you!
+        </p>
       </div>
 
       <div className="mt-10 border-t border-cream-300 pt-7">

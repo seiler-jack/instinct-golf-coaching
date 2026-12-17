@@ -383,24 +383,31 @@ export function OnCourseExample() {
               leading-relaxed text-forest-700
             ">
               <p>
+                The point isn't to hit a perfect shot. It's to make a
+                better decision with the shot you have. Your shot
+                pattern doesn't change just because the target does.
+                Understanding where your ball tends to go helps you
+                choose targets that give your misses room to be misses,
+                rather than mistakes that cost you strokes.
+              </p>
+
+              <p>
                 <strong className="text-forest-900">
                   Aim at the flag
                 </strong>{' '}
-                and a good shot might leave a shorter putt.
-                But the dashed aim line shifts your whole
-                pattern right. The hatched area shows where
-                a normally playable miss can become a
-                penalty drop.
+                and a good shot might leave a shorter putt. But your
+                normal pattern brings the water into play. The
+                potential reward comes with a greater chance of a
+                costly miss.
               </p>
 
               <p>
                 <strong className="text-forest-900">
                   Aim toward the center
                 </strong>{' '}
-                and the same pattern clears the water.
-                You’re trading a potentially shorter putt
-                for more room to miss, not asking yourself
-                to make a better swing.
+                and the same pattern has room to miss without finding
+                trouble. You might leave a longer putt, but you've
+                reduced the chance of a penalty.
               </p>
 
               <a

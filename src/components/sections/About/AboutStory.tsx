@@ -18,12 +18,12 @@ export function AboutStory() {
 
             <div className="mt-8 space-y-6 text-base leading-8 text-forest-700 sm:text-lg">
               <p>
-                I've been playing golf for 20 years—all of my adult life—and I
-                honestly believe it's the greatest sport in the world. There
-                are so many things to love about it: the battles with yourself,
-                the challenges nature throws your way, the pursuit of
-                perfection in a game where perfection is impossible. You can
-                spend a lifetime playing and still feel like you've only
+                I've been playing golf for the last 20 years—all of my adult 
+                life—and I honestly believe it's the greatest sport in the 
+                world. There are so many things to love about it: the battles 
+                with yourself, the challenges nature throws your way, the 
+                pursuit of perfection in a game where perfection is impossible. 
+                You can spend a lifetime playing and still feel like you've only
                 scratched the surface.
               </p>
 
@@ -76,8 +76,7 @@ export function AboutStory() {
 
             <p className="mt-10 border-l-2 border-sage-200 pl-6 font-serif text-2xl leading-relaxed text-forest-800">
               <strong className="font-semibold">
-                I want to teach you to play golf, not just keep letting golf
-                play you.
+                I want to teach you to PLAY golf, not keep letting golf play you.
               </strong>
             </p>
           </article>
@@ -106,7 +105,7 @@ export function AboutStory() {
                 <dt className="font-mono text-xs tracking-wider text-forest-600 uppercase">
                   Playing
                 </dt>
-                <dd className="mt-1 text-forest-900">20 years</dd>
+                <dd className="mt-1 text-forest-900">20 years and counting</dd>
               </div>
 
               <div>
@@ -124,6 +123,15 @@ export function AboutStory() {
                 </dt>
                 <dd className="mt-1 text-forest-900">
                   Strategy and swing mechanics
+                </dd>
+              </div>
+
+              <div>
+                <dt className="font-mono text-xs tracking-wider text-forest-600 uppercase">
+                  Location
+                </dt>
+                <dd className="mt-1 text-forest-900">
+                  Based out of Kansas City
                 </dd>
               </div>
             </dl>

@@ -179,7 +179,7 @@ export function Hero({
               />
 
               <span className="ml-1 font-mono text-xs font-bold tracking-wider text-forest-800">
-                ALIGN YOUR SUBCONSCIOUS WITH STATISTICS
+                PLAY WITH PURPOSE. PLAY WITH CONFIDENCE.
               </span>
 
             </div>

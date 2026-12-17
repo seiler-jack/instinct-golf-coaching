@@ -15,7 +15,7 @@ const tiers: CoachingTier[] = [
     price: 'Free',
     cadence: 'Always',
     description:
-      'Golf is better when you have someone in your corner. Send me the rounds you’re proud of, the holes you’d rather forget, and the questions that keep following you to the next tee.',
+      'Golf is better when you have someone in your corner. Send the rounds you’re proud of, the holes you’d rather forget, and the questions that keep following you to the next tee.',
     outcome:
       'You’ll have a thoughtful golf buddy who understands the game and is happy to listen—without turning every conversation into a lesson.',
     icon: Heart,

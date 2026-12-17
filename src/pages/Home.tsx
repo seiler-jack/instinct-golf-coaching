@@ -19,7 +19,7 @@ function Home() {
         href: '/philosophy',
       }}
 
-      supportingLabel="THOUGHTFUL COACHING • INTENTIONAL PRACTICE"
+      supportingLabel="THOUGHTFUL COACHING • SMARTER DECISIONS"
     />
   )
 }
